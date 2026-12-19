@@ -2,7 +2,7 @@
 
 Public privacy policy for Kolekt Reader in English and Brazilian Portuguese.
 
-Published with GitHub Pages: https://brnsalg.github.io/kolekt-privacy/
+Published with GitHub Pages: https://brnsalg.github.io/kolekt-privacy-policy/
 
 This repository contains only the policy website. The application source is maintained separately.
 
